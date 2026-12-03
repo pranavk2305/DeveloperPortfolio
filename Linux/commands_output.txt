@@ -1,0 +1,90 @@
+===== ls -la ~ =====
+total 84
+drwx------  1 pranav pranav  1186 Dec  3 14:46 .
+drwxr-xr-x. 1 root   root      12 Oct  4 12:59 ..
+drwxr-xr-x  1 pranav pranav     0 Nov 26 20:16 Applications
+drwxr-xr-x  1 pranav pranav     0 Oct  5 12:54 Arduino
+drwxr-xr-x  1 pranav pranav   242 Oct  5 12:56 .arduino15
+drwxr-xr-x  1 pranav pranav   230 Oct  5 12:55 .arduinoIDE
+-rw-------  1 pranav pranav 39119 Dec  3 14:17 .bash_history
+-rw-r--r--  1 pranav pranav    18 Jan 16  2026 .bash_logout
+-rw-r--r--  1 pranav pranav   187 Oct 23 10:55 .bash_profile
+-rw-r--r--  1 pranav pranav   874 Nov 18 22:16 .bashrc
+drwxr-xr-x  1 pranav pranav  1776 Dec  3 13:21 .cache
+drwxr-xr-x  1 pranav pranav  2188 Dec  3 17:10 .config
+drwx------  1 pranav pranav    74 Nov 12 10:18 .copilot
+drwxr-xr-x  1 pranav pranav    86 Oct 31 21:02 cse103_backups
+drwxr-xr-x  1 pranav pranav    16 Nov 10 14:43 cse103_lab
+drwxr-xr-x  1 pranav pranav   152 Nov 24 18:47 Desktop
+drwxr-xr-x  1 pranav pranav   106 Nov 21 14:30 developer-portfolio
+drwxr-xr-x  1 pranav pranav    98 Dec  2 09:46 DeveloperPortfolio
+drwxr-xr-x  1 pranav pranav   218 Dec  3 14:50 DeveloperPortfolio_Backups
+drwxr-xr-x  1 pranav pranav   186 Dec  3 15:02 DeveloperPortfolio-GitHub
+drwxr-xr-x  1 pranav pranav     0 Nov 24 12:23 .discord-rpc
+drwxr-xr-x  1 pranav pranav     0 Oct  4 13:02 Documents
+drwxr-xr-x  1 pranav pranav    12 Oct  5 12:23 .dotnet
+drwxr-xr-x  1 pranav pranav  1528 Dec  3 16:35 Downloads
+drwxr-xr-x  1 pranav pranav    98 Nov 19 11:46 express-hello
+-rw-r--r--  1 pranav pranav    89 Nov 10 14:42 .gitconfig
+-rw-r--r--  1 pranav pranav     0 Dec  3 10:42 .gtkrc-2.0
+-rw-r--r--  1 pranav pranav   397 Dec  3 10:42 .gtkrc-2.0-kde4
+drwxr-xr-x  1 pranav pranav   158 Nov 18 21:39 .icons
+-rw-r--r--  1 pranav pranav   956 Oct 23 10:55 install.log
+drwxr-xr-x  1 pranav pranav    30 Oct 22 10:29 .ipython
+drwxr-xr-x  1 pranav pranav    10 Nov  7 17:13 .java
+drwx------  1 pranav pranav    98 Dec  3 13:08 .kde
+drwxr-xr-x  1 pranav pranav    42 Sep  5 22:27 .local
+drwxr-xr-x  1 pranav pranav     0 Oct  4 13:02 Music
+drwxr-xr-x  1 pranav pranav    76 Oct  5 11:17 myenv
+drwxr-xr-x  1 pranav pranav    40 Nov 19 11:38 my-node-app
+-rw-r--r--  1 pranav pranav   347 Oct  7 10:32 notes fundamental
+drwxr-xr-x  1 pranav pranav    26 Nov 19 11:45 .npm
+drwxr-xr-x  1 pranav pranav    10 Nov  7 17:13 .openjfx
+drwxr-xr-x  1 pranav pranav    22 Oct 31 20:16 Pictures
+drwx------  1 pranav pranav    10 Oct  5 12:54 .pki
+drwxr-xr-x  1 pranav pranav   334 Nov 18 22:05 plasmify
+drwxr-xr-x  1 pranav pranav     0 Oct  4 13:02 Public
+-rw-r--r--  1 pranav pranav   423 Dec  1 15:56 .python_history
+-rwxr-xr-x  1 pranav pranav   388 Oct 31 20:07 script1_hello.sh
+drwxr-xr-x  1 pranav pranav   134 Nov 17 21:41 .spicetify
+drwxr-xr-x  1 pranav pranav   164 Nov 12 14:46 .steam
+lrwxrwxrwx  1 pranav pranav    31 Nov 12 12:20 .steampath -> /home/pranav/.steam/sdk32/steam
+lrwxrwxrwx  1 pranav pranav    29 Nov 12 12:20 .steampid -> /home/pranav/.steam/steam.pid
+drwxr-xr-x  1 pranav pranav    18 Oct  4 13:02 Templates
+drwxr-xr-x  1 pranav pranav   100 Nov 27 21:36 ThermoMind-capstone-project
+drwxr-xr-x  1 pranav pranav   490 Nov 27 21:54 ThermoMind-mine
+drwxr-xr-x  1 pranav pranav   490 Nov 27 21:54 ThermoMind-original
+drwxr-xr-x  1 pranav pranav     6 Oct  4 19:22 .var
+drwxr-xr-x  1 pranav pranav     0 Oct  4 13:02 Videos
+drwxr-xr-x  1 pranav pranav    70 Nov 12 11:23 .vscode
+drwxr-xr-x  1 pranav pranav    26 Oct  5 12:19 .vscode-shared
+
+===== ps aux | head -10 =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24176 15060 ?        Ss   10:26   0:05 /usr/lib/systemd/systemd --switched-root --system --deserialize=53 splash
+root           2  0.0  0.0      0     0 ?        S    10:26   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    10:26   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   10:26   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   10:26   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   10:26   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   10:26   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   10:26   0:00 [kworker/R-netns]
+root          10  0.0  0.0      0     0 ?        I<   10:26   0:00 [kworker/0:0H-kblockd]
+
+===== df -h =====
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda2       228G   28G  198G  13% /
+devtmpfs        4.0M     0  4.0M   0% /dev
+tmpfs           5.8G   50M  5.8G   1% /dev/shm
+tmpfs           2.4G  1.8M  2.4G   1% /run
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           5.8G   94M  5.7G   2% /tmp
+/dev/sda2       228G   28G  198G  13% /home
+/dev/sda1       2.0G  676M  1.2G  37% /boot
+tmpfs           1.2G   25M  1.2G   3% /run/user/1000
+
+===== free -h =====
+               total        used        free      shared  buff/cache   available
+Mem:            11Gi       7.3Gi       2.1Gi       766Mi       3.2Gi       4.2Gi
+Swap:           16Gi       206Mi        16Gi
