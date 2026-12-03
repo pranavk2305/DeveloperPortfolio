@@ -1,0 +1,17 @@
+     Static hostname: nobara-pc
+           Icon name: computer-laptop
+             Chassis: laptop 💻
+          Machine ID: a5e90d44b36b4f79b3b4b7141a21be58
+             Boot ID: 8f062b05b09b4bd294ae818cab4791fd
+    Operating System: Nobara Linux 44
+         CPE OS Name: cpe:/o:nobaraproject:nobara:44
+      OS Support End: Wed 2027-05-19
+OS Support Remaining: 5month 2w 1d
+              Kernel: Linux 7.3.4-202.nobara.fc44.x86_64
+        Architecture: x86-64
+     Hardware Vendor: Dell Inc.
+      Hardware Model: Inspiron 3521
+    Hardware Version: A10
+    Firmware Version: A10
+       Firmware Date: Mon 2013-08-19
+        Firmware Age: 13y 3month 1w 6d
